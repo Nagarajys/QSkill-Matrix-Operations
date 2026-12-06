@@ -29,7 +29,7 @@ The Matrix Operations Tool is a Python application developed using the NumPy lib
 
 ## 📂 Project Status
 
-🚧 Currently under development.
+🚧 completed ( I took 3 days)
 
 ## 👨‍💻 Internship
 
